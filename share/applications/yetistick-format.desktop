@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Formateador USB
+Name[es]=Formateador USB
+Name[en]=USB Stick Formatter
+GenericName=Formatear una memoria USB
+GenericName[es]=Formatear una memoria USB
+GenericName[en]=Format a USB stick
+Comment=Formatear una memoria USB con Yeti Stick
+Comment[es]=Formatear una memoria USB con Yeti Stick
+Comment[en]=Format a USB stick with Yeti Stick
+Keywords=usb;formatear;format;fat32;exfat;ntfs;ext4;
+Exec=yetistick -m format
+Icon=yetistick
+Terminal=false
+Categories=System;

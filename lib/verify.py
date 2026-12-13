@@ -13,8 +13,8 @@ import threading
 gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk, GLib
 
-APP = 'mintstick'
-LOCALE_DIR = "/usr/share/linuxmint/locale"
+APP = 'yetistick'
+LOCALE_DIR = "/usr/share/locale"
 locale.bindtextdomain(APP, LOCALE_DIR)
 gettext.bindtextdomain(APP, LOCALE_DIR)
 gettext.textdomain(APP)
@@ -29,7 +29,7 @@ TRUSTED_SIGNATURES = {"27DEB15644C6B3CF3BD7D291300F846BA25BAE09": "Linux Mint",
 
 MINT_MIRROR = "https://mirrors.kernel.org/linuxmint"
 
-CACHE_DIR = os.path.expanduser("~/.cache/mintstick")
+CACHE_DIR = os.path.expanduser("~/.cache/yetistick")
 subprocess.call(["mkdir", "-p", CACHE_DIR])
 PATH_SUMS = os.path.join(CACHE_DIR, "sha256sum.txt")
 PATH_GPG = os.path.join(CACHE_DIR, "sha256sum.txt.gpg")
@@ -65,7 +65,7 @@ class App():
         self.filename = None # filename of the ISO
         self.builder = Gtk.Builder()
         self.builder.set_translation_domain(APP)
-        self.builder.add_from_file("/usr/share/mintstick/verify.ui")
+        self.builder.add_from_file("/usr/share/yetistick/verify.ui")
         self.window = self.builder.get_object("main_window")
         self.window.connect("destroy", self.quit)
         self.window.set_position(Gtk.WindowPosition.CENTER)
@@ -311,7 +311,7 @@ class App():
             if verified.fingerprint in TRUSTED_SIGNATURES.keys():
                 name = TRUSTED_SIGNATURES[verified.fingerprint]
                 logo_name = name.replace(" ", "").lower().strip()
-                logo_name = f"mintstick-logo-{logo_name}"
+                logo_name = f"yetistick-logo-{logo_name}"
                 self.show_result(logo_name, _("Everything looks good!"),
                     summary=_("This is an official ISO image."),
                     details=details)
@@ -372,7 +372,7 @@ class App():
         Gtk.main_quit()
 
 if len(sys.argv) != 2:
-    print("Usage:\n  mint-iso-verify iso_file\n\nExiting.")
+    print("Usage:\n  yetistick-verify iso_file\n\nExiting.")
     sys.exit(1)
 
 filename = sys.argv[1]

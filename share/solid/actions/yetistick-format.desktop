@@ -1,0 +1,11 @@
+[Desktop Entry]
+X-KDE-Solid-Predicate=[ StorageDrive.removable == 'true' AND StorageDrive.bus == 'Usb' ]
+Type=Service
+Actions=open;
+
+[Desktop Action open]
+Exec=yetistick -m format -u %d
+Icon=drive-removable-media-usb-pendrive
+Name=Formatear memoria USB
+Name[es]=Formatear memoria USB
+Name[en]=Format USB stick

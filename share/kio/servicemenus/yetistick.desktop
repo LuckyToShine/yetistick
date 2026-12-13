@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Service
+MimeType=application/x-cd-image;application/x-iso9660-image;application/x-raw-disk-image;
+Actions=write;verify;
+X-KDE-Submenu=Yeti Stick
+
+[Desktop Action write]
+Name=Crear una memoria USB de arranque
+Name[es]=Crear una memoria USB de arranque
+Name[en]=Make bootable USB stick
+Icon=yetistick
+Exec=yetistick -m iso -i %f
+
+[Desktop Action verify]
+Name=Verificar
+Name[es]=Verificar
+Name[en]=Verify
+Icon=yetistick
+Exec=yetistick-verify %f

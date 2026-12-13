@@ -1,0 +1,276 @@
+# Spanish translation for Yeti Stick.
+# This file is distributed under the same license as the yetistick package.
+msgid ""
+msgstr ""
+"Project-Id-Version: yetistick\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "This will destroy all data on the USB stick, are you sure you want to proceed?"
+msgstr "Esta acción destruirá todos los datos de la memoria USB. ¿Seguro que quiere continuar?"
+
+msgid "Format"
+msgstr "Formatear"
+
+msgid "The USB stick was formatted successfully."
+msgstr "La memoria USB se formateó correctamente."
+
+#, python-format
+msgid "An error occured while creating a partition on %s."
+msgstr "Ocurrió un error al crear una partición en %s."
+
+msgid "Authentication Error."
+msgstr "Error de autenticación."
+
+msgid "An error occurred."
+msgstr "Ocurrió un error."
+
+msgid "Write"
+msgstr "Grabar"
+
+msgid "The image was successfully written."
+msgstr "La imagen se grabó correctamente."
+
+msgid "Not enough space on the USB stick."
+msgstr "No hay suficiente espacio en la memoria USB."
+
+msgid "An error occured while copying the image."
+msgstr "Ocurrió un error al copiar la imagen."
+
+msgid "bytes"
+msgstr "bytes"
+
+msgid "KB"
+msgstr "KB"
+
+msgid "MB"
+msgstr "MB"
+
+msgid "GB"
+msgstr "GB"
+
+msgid "TB"
+msgstr "TB"
+
+msgid "ISO images"
+msgstr "Imágenes ISO"
+
+msgid "Checksum files"
+msgstr "Archivos de suma de verificación"
+
+msgid "GPG signatures"
+msgstr "Firmas GPG"
+
+msgid "Calculating..."
+msgstr "Calculando..."
+
+msgid "No volume ID found"
+msgstr "No se encontró el ID del volumen"
+
+msgid "The checksum is correct"
+msgstr "La suma de verificación es correcta"
+
+msgid "The checksum is correct but the authenticity of the sum was not verified."
+msgstr "La suma de verificación es correcta, pero no se verificó la autenticidad de la suma."
+
+msgid "Checksum mismatch"
+msgstr "La suma de verificación no coincide"
+
+msgid "Download the ISO image again. Its checksum does not match."
+msgstr "Descargue de nuevo la imagen ISO. Su suma de verificación no coincide."
+
+msgid "The sums file could not be downloaded. Check the URL."
+msgstr "No se pudo descargar el archivo de sumas. Revise la URL."
+
+msgid "The gpg file could not be downloaded. Check the URL."
+msgstr "No se pudo descargar el archivo GPG. Revise la URL."
+
+msgid "The sums file could not be checked."
+msgstr "No se pudo comprobar el archivo de sumas."
+
+msgid "The gpg file could not be checked."
+msgstr "No se pudo comprobar el archivo GPG."
+
+msgid "Integrity check failed"
+msgstr "Falló la comprobación de integridad"
+
+msgid "The SHA256 sums file is not signed."
+msgstr "El archivo de sumas SHA256 no está firmado."
+
+#, python-format
+msgid "Signed by: %s"
+msgstr "Firmado por: %s"
+
+msgid "Unknown signature"
+msgstr "Firma desconocida"
+
+msgid "Key not found on keyserver."
+msgstr "No se encontró la clave en el servidor de claves."
+
+msgid "Everything looks good!"
+msgstr "¡Todo está en orden!"
+
+msgid "This is an official ISO image."
+msgstr "Esta es una imagen ISO oficial."
+
+msgid "This ISO image is verified by a trusted signature."
+msgstr "Esta imagen ISO está verificada por una firma de confianza."
+
+msgid "If you trust the signature you can trust the ISO."
+msgstr "Si confía en la firma, puede confiar en la imagen ISO."
+
+msgid "Untrusted signature"
+msgstr "Firma no confiable"
+
+msgid "This ISO image is verified by an untrusted signature."
+msgstr "Esta imagen ISO está verificada por una firma no confiable."
+
+msgid "An error occurred"
+msgstr "Ocurrió un error"
+
+msgid "The SHA256 sum of the ISO image is incorrect."
+msgstr "La suma SHA256 de la imagen ISO es incorrecta."
+
+msgid "The SHA256 sums file does not contain sums for this ISO image."
+msgstr "El archivo de sumas SHA256 no contiene sumas para esta imagen ISO."
+
+msgid "USB stick:"
+msgstr "Memoria USB:"
+
+msgid "Filesystem:"
+msgstr "Sistema de archivos:"
+
+msgid "Select a USB stick"
+msgstr "Seleccione una memoria USB"
+
+msgid "Volume label:"
+msgstr "Etiqueta del volumen:"
+
+msgid "Choose a name for your USB Stick"
+msgstr "Elija un nombre para su memoria USB"
+
+msgid "USB Stick"
+msgstr "Memoria USB"
+
+msgid ""
+"FAT32 \n"
+"  + Compatible everywhere.\n"
+"  -  Cannot handle files larger than 4GB.\n"
+"\n"
+"exFAT\n"
+"  + Compatible almost everywhere.\n"
+"  + Can handle files larger than 4GB.\n"
+"  -  Not as compatible as FAT32.\n"
+"\n"
+"NTFS \n"
+"  + Compatible with Windows.\n"
+"  -  Not compatible with Mac and most hardware devices.\n"
+"  -  Occasional compatibility problems with Linux (NTFS is proprietary and reverse engineered).\n"
+"\n"
+"EXT4 \n"
+"  + Modern, stable, fast, journalized.\n"
+"  + Supports Linux file permissions.\n"
+"  -  Not compatible with Windows, Mac and most hardware devices.\n"
+msgstr ""
+"FAT32 \n"
+"  + Compatible en todas partes.\n"
+"  -  No admite archivos de más de 4 GB.\n"
+"\n"
+"exFAT\n"
+"  + Compatible casi en todas partes.\n"
+"  + Admite archivos de más de 4 GB.\n"
+"  -  No es tan compatible como FAT32.\n"
+"\n"
+"NTFS \n"
+"  + Compatible con Windows.\n"
+"  -  No es compatible con Mac ni con la mayoría de los dispositivos.\n"
+"  -  Problemas de compatibilidad ocasionales con Linux (NTFS es privativo y se obtuvo mediante ingeniería inversa).\n"
+"\n"
+"EXT4 \n"
+"  + Moderno, estable, rápido y con registro (journaling).\n"
+"  + Admite los permisos de archivos de Linux.\n"
+"  -  No es compatible con Windows, Mac ni la mayoría de los dispositivos.\n"
+
+msgid "USB Stick Formatter"
+msgstr "Formateador USB"
+
+msgid "Format a USB stick"
+msgstr "Formatear una memoria USB"
+
+msgid "ISO image:"
+msgstr "Imagen ISO:"
+
+msgid "Select an image"
+msgstr "Seleccione una imagen"
+
+msgid "Select Image"
+msgstr "Seleccionar imagen"
+
+msgid "Verify"
+msgstr "Verificar"
+
+msgid "Verify the authenticity and integrity of the image"
+msgstr "Verificar la autenticidad y la integridad de la imagen"
+
+msgid "This ISO looks like a Windows image."
+msgstr "Esta ISO parece ser una imagen de Windows."
+
+msgid "Windows images require special processing."
+msgstr "Las imágenes de Windows requieren un procesamiento especial."
+
+msgid "More information"
+msgstr "Más información"
+
+msgid "USB Image Writer"
+msgstr "Grabador de imágenes USB"
+
+msgid "Make a bootable USB stick"
+msgstr "Crear una memoria USB de arranque"
+
+msgid "ISO:"
+msgstr "ISO:"
+
+msgid "Volume:"
+msgstr "Volumen:"
+
+msgid "SHA256sum:"
+msgstr "Suma SHA256:"
+
+msgid "Size:"
+msgstr "Tamaño:"
+
+msgid "SHA256 sums file:"
+msgstr "Archivo de sumas SHA256:"
+
+msgid "GPG signed file:"
+msgstr "Archivo firmado con GPG:"
+
+msgid "URLs"
+msgstr "URL"
+
+msgid "SHA256 sums file"
+msgstr "Archivo de sumas SHA256"
+
+msgid "GPG signed file"
+msgstr "Archivo firmado con GPG"
+
+msgid "Local files"
+msgstr "Archivos locales"
+
+msgid "SHA256 sum"
+msgstr "Suma SHA256"
+
+msgid "Check"
+msgstr "Comprobar"
+
+msgid "Checksum"
+msgstr "Suma de verificación"
+
+msgid "Go back"
+msgstr "Volver"
+
+msgid "ISO Verification"
+msgstr "Verificación de ISO"

@@ -2,7 +2,7 @@
 
 import os, sys
 import argparse
-sys.path.append('/usr/lib/mintstick')
+sys.path.append('/usr/lib/yetistick')
 from mountutils import do_umount
 import parted
 import syslog
@@ -11,8 +11,9 @@ def raw_write(source, target):
     syslog.syslog(f"Writing '{source}' on '{target}'")
     try:
         do_umount(target)
-        bs = 4096
+        bs = 4 * 1024 * 1024
         size=0
+        percent = -1
         input = open(source, 'rb')
         total_size = float(os.path.getsize(source))
 
@@ -35,7 +36,10 @@ def raw_write(source, target):
             output.write(buffer)
             size = size + len(buffer)
             written = written + len(buffer)
-            print(size/total_size)
+            # The GUI only redraws on a new whole percent, so skip the other lines.
+            if int(size * 100 / total_size) != percent:
+                percent = int(size * 100 / total_size)
+                print(size/total_size)
             if (written >= increment):
                 output.flush()
                 os.fsync(output.fileno())
@@ -61,8 +65,8 @@ def main():
     # parse command line options
     try:
         parser = argparse.ArgumentParser(description="Format USB",
-                                         prog="mint-stick-write",
-                                         epilog="Example : mint-stick-write -s /foo/image.iso -t /dev/sdj")
+                                         prog="yetistick-write",
+                                         epilog="Example : yetistick-write -s /foo/image.iso -t /dev/sdj")
         parser.add_argument("-s", "--source", help="Source iso path", type=str, required=True)
         parser.add_argument("-t", "--target", help="Target device path", type=str, required=True)
         args = parser.parse_args()

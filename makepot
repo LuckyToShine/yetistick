@@ -1,8 +1,7 @@
 #!/bin/bash
 
-xgettext --keyword=_ --keyword=N_ --output=mintstick.pot \
-    lib/mintstick.py \
+xgettext --keyword=_ --keyword=N_ --output=yetistick.pot \
+    lib/yetistick.py \
     lib/verify.py \
-    generate_additional_files.py \
-    share/mintstick/mintstick.ui \
-    share/mintstick/verify.ui
+    share/yetistick/yetistick.ui \
+    share/yetistick/verify.ui

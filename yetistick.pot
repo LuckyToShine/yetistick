@@ -1,0 +1,347 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:37-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: lib/yetistick.py:353
+msgid ""
+"This will destroy all data on the USB stick, are you sure you want to "
+"proceed?"
+msgstr ""
+
+#: lib/yetistick.py:364 share/yetistick/yetistick.ui:138
+msgid "Format"
+msgstr ""
+
+#: lib/yetistick.py:408
+msgid "The USB stick was formatted successfully."
+msgstr ""
+
+#: lib/yetistick.py:411
+#, python-format
+msgid "An error occured while creating a partition on %s."
+msgstr ""
+
+#: lib/yetistick.py:413 lib/yetistick.py:525
+msgid "Authentication Error."
+msgstr ""
+
+#: lib/yetistick.py:418 lib/yetistick.py:531
+msgid "An error occurred."
+msgstr ""
+
+#: lib/yetistick.py:436 share/yetistick/yetistick.ui:384
+msgid "Write"
+msgstr ""
+
+#: lib/yetistick.py:518
+msgid "The image was successfully written."
+msgstr ""
+
+#: lib/yetistick.py:521
+msgid "Not enough space on the USB stick."
+msgstr ""
+
+#: lib/yetistick.py:523
+msgid "An error occured while copying the image."
+msgstr ""
+
+#: lib/verify.py:55
+msgid "bytes"
+msgstr ""
+
+#: lib/verify.py:55
+msgid "KB"
+msgstr ""
+
+#: lib/verify.py:55
+msgid "MB"
+msgstr ""
+
+#: lib/verify.py:55
+msgid "GB"
+msgstr ""
+
+#: lib/verify.py:55
+msgid "TB"
+msgstr ""
+
+#: lib/verify.py:89
+msgid "ISO images"
+msgstr ""
+
+#: lib/verify.py:93
+msgid "Checksum files"
+msgstr ""
+
+#: lib/verify.py:97
+msgid "GPG signatures"
+msgstr ""
+
+#: lib/verify.py:112 lib/verify.py:113 lib/verify.py:114
+msgid "Calculating..."
+msgstr ""
+
+#: lib/verify.py:172
+msgid "No volume ID found"
+msgstr ""
+
+#: lib/verify.py:221
+msgid "The checksum is correct"
+msgstr ""
+
+#: lib/verify.py:222
+msgid ""
+"The checksum is correct but the authenticity of the sum was not verified."
+msgstr ""
+
+#: lib/verify.py:224
+msgid "Checksum mismatch"
+msgstr ""
+
+#: lib/verify.py:225
+msgid "Download the ISO image again. Its checksum does not match."
+msgstr ""
+
+#: lib/verify.py:237
+msgid "The sums file could not be downloaded. Check the URL."
+msgstr ""
+
+#: lib/verify.py:246
+msgid "The gpg file could not be downloaded. Check the URL."
+msgstr ""
+
+#: lib/verify.py:257
+msgid "The sums file could not be checked."
+msgstr ""
+
+#: lib/verify.py:264
+msgid "The gpg file could not be checked."
+msgstr ""
+
+#: lib/verify.py:274
+msgid "Integrity check failed"
+msgstr ""
+
+#: lib/verify.py:283
+msgid "The SHA256 sums file is not signed."
+msgstr ""
+
+#: lib/verify.py:287
+#, python-format
+msgid "Signed by: %s"
+msgstr ""
+
+#: lib/verify.py:304
+msgid "Unknown signature"
+msgstr ""
+
+#: lib/verify.py:305
+msgid "Key not found on keyserver."
+msgstr ""
+
+#: lib/verify.py:316 lib/verify.py:322
+msgid "Everything looks good!"
+msgstr ""
+
+#: lib/verify.py:317
+msgid "This is an official ISO image."
+msgstr ""
+
+#: lib/verify.py:323
+msgid "This ISO image is verified by a trusted signature."
+msgstr ""
+
+#: lib/verify.py:326
+msgid "If you trust the signature you can trust the ISO."
+msgstr ""
+
+#: lib/verify.py:327
+msgid "Untrusted signature"
+msgstr ""
+
+#: lib/verify.py:328
+msgid "This ISO image is verified by an untrusted signature."
+msgstr ""
+
+#: lib/verify.py:333
+msgid "An error occurred"
+msgstr ""
+
+#: lib/verify.py:344
+msgid "The SHA256 sum of the ISO image is incorrect."
+msgstr ""
+
+#: lib/verify.py:345
+msgid "The SHA256 sums file does not contain sums for this ISO image."
+msgstr ""
+
+#: share/yetistick/yetistick.ui:28 share/yetistick/yetistick.ui:326
+msgid "USB stick:"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:44
+msgid "Filesystem:"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:60 share/yetistick/yetistick.ui:341
+msgid "Select a USB stick"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:87
+msgid "Volume label:"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:101
+msgid "Choose a name for your USB Stick"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:106
+msgid "USB Stick"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:182
+msgid ""
+"FAT32 \n"
+"  + Compatible everywhere.\n"
+"  -  Cannot handle files larger than 4GB.\n"
+"\n"
+"exFAT\n"
+"  + Compatible almost everywhere.\n"
+"  + Can handle files larger than 4GB.\n"
+"  -  Not as compatible as FAT32.\n"
+"\n"
+"NTFS \n"
+"  + Compatible with Windows.\n"
+"  -  Not compatible with Mac and most hardware devices.\n"
+"  -  Occasional compatibility problems with Linux (NTFS is proprietary and "
+"reverse engineered).\n"
+"\n"
+"EXT4 \n"
+"  + Modern, stable, fast, journalized.\n"
+"  + Supports Linux file permissions.\n"
+"  -  Not compatible with Windows, Mac and most hardware devices.\n"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:265
+msgid "USB Stick Formatter"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:266
+msgid "Format a USB stick"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:297
+msgid "ISO image:"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:311
+msgid "Select an image"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:313
+msgid "Select Image"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:368 share/yetistick/verify.ui:258
+#: share/yetistick/verify.ui:346
+msgid "Verify"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:374
+msgid "Verify the authenticity and integrity of the image"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:506
+msgid "This ISO looks like a Windows image."
+msgstr ""
+
+#: share/yetistick/yetistick.ui:521
+msgid "Windows images require special processing."
+msgstr ""
+
+#: share/yetistick/yetistick.ui:534
+msgid "More information"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:558
+msgid "USB Image Writer"
+msgstr ""
+
+#: share/yetistick/yetistick.ui:559
+msgid "Make a bootable USB stick"
+msgstr ""
+
+#: share/yetistick/verify.ui:40
+msgid "ISO:"
+msgstr ""
+
+#: share/yetistick/verify.ui:106
+msgid "Volume:"
+msgstr ""
+
+#: share/yetistick/verify.ui:118
+msgid "SHA256sum:"
+msgstr ""
+
+#: share/yetistick/verify.ui:130
+msgid "Size:"
+msgstr ""
+
+#: share/yetistick/verify.ui:213
+msgid "SHA256 sums file:"
+msgstr ""
+
+#: share/yetistick/verify.ui:237
+msgid "GPG signed file:"
+msgstr ""
+
+#: share/yetistick/verify.ui:283
+msgid "URLs"
+msgstr ""
+
+#: share/yetistick/verify.ui:299
+msgid "SHA256 sums file"
+msgstr ""
+
+#: share/yetistick/verify.ui:311
+msgid "GPG signed file"
+msgstr ""
+
+#: share/yetistick/verify.ui:371
+msgid "Local files"
+msgstr ""
+
+#: share/yetistick/verify.ui:388
+msgid "SHA256 sum"
+msgstr ""
+
+#: share/yetistick/verify.ui:409
+msgid "Check"
+msgstr ""
+
+#: share/yetistick/verify.ui:433
+msgid "Checksum"
+msgstr ""
+
+#: share/yetistick/verify.ui:535
+msgid "Go back"
+msgstr ""
+
+#: share/yetistick/verify.ui:584
+msgid "ISO Verification"
+msgstr ""

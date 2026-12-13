@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Yeti Stick
+GenericName=Grabador de imágenes USB
+GenericName[es]=Grabador de imágenes USB
+GenericName[en]=USB Image Writer
+Comment=Crear una memoria USB de arranque
+Comment[es]=Crear una memoria USB de arranque
+Comment[en]=Make a bootable USB stick
+Keywords=usb;iso;imagen;image;arranque;bootable;
+Exec=yetistick -m iso
+Icon=yetistick
+Terminal=false
+Categories=System;
